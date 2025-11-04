@@ -113,7 +113,7 @@ export function EditServiceWizard({ serviceId, initialData, onSuccess, onCancel 
       const { data, error } = await supabase
         .from('service_options')
         .insert([
-          { 
+          {
             service_id: serviceId,
             name: newOption.name,
             price: parseFloat(newOption.price),
